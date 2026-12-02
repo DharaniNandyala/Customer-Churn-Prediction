@@ -1,0 +1,8 @@
+{
+    "Best Model": "Logistic Regression",
+    "Accuracy": 0.7388218594748048,
+    "Precision": 0.5051546391752577,
+    "Recall": 0.786096256684492,
+    "F1 Score": 0.6150627615062761,
+    "ROC AUC": 0.841558810612519
+}
